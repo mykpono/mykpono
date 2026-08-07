@@ -14,6 +14,3 @@ Product and GTM leader with 18 years of experience building, managing, and growi
 - 🔍 [Ultimate SEO/GEO/AEO plugin](https://github.com/mykpono/ultimate-seo-geo) — search and AI-visibility auditing
 - 🔳 [QR Code Agent](https://qrcodeagent.net/) — free to use
 - ✍️ [Spreadup](https://github.com/mykpono/spreadup) — Chrome extension for formatting and publishing LinkedIn posts
-### **📈 my github stats**
- 
-[![mykpono's GitHub stats](https://github-readme-stats.vercel.app/api?username=mykpono&show_icons=true&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
