@@ -4,7 +4,6 @@ Product growth and go-to-market leader in San Francisco. 18 years building, mana
 
 ## 📚 Writing and courses
 
-- 📘 [Mastering Product Experience in SaaS](https://www.mykpono.com/mastering-product-experience-in-saas-with-product-led-strategy/) — book
 - 🎤 [How to Run Customer Interviews](https://lab.mykpono.com/course-How-to-Run-Customer-User-Interviews-13cbee28614780feb9b9fbe594eb145c) — free course
 - 🎯 [How to Create an Ideal Customer Profile](https://www.mykpono.com/ideal-customer-profile-icp-how-to-create-a-comprehensive-customer-profile/)
 - 📣 [How to Design Strategic Messaging](https://www.mykpono.com/strategic-communication-how-to-develop-strategic-messaging-and-positioning/)
