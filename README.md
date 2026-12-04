@@ -1,4 +1,4 @@
-# Myk Pono
+👋 Welcome! I'm Myk...
 
 Product growth and go-to-market leader in San Francisco. 18 years building, managing, and growing consumer and enterprise products, owning the full customer lifecycle from acquisition through retention. Scaled products 3x twice. Author of *Mastering Product Experience in SaaS*.
 
