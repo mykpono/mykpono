@@ -11,7 +11,7 @@ Product growth and go-to-market leader in San Francisco. 18 years building, mana
 
 ## 🛠️ Things I've built
 
-- 🔍 [Ultimate SEO/GEO/AEO](https://github.com/mykpono/ultimate-seo-geo) — open-source skill that audits sites for Google and AI search (ChatGPT, Perplexity, AI Overviews). 100+ GitHub stars
+- 🔍 [Ultimate SEO/GEO/AEO](https://github.com/mykpono/ultimate-seo-geo) — open-source skill that audits sites for Google and AI search 100+ GitHub stars
 - 🔳 [QR Code Agent](https://qrcodeagent.net/) — free, no-sign-up QR generator that runs in the browser
 - ✍️ [Spreadup](https://github.com/mykpono/spreadup) — Chrome extension for formatting and publishing LinkedIn posts
 
