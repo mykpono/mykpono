@@ -11,6 +11,6 @@ Product and GTM leader with 18 years of experience building, managing, and growi
 - 📣 [Strategic Messaging: How to Design Strategic Messaging](https://www.mykpono.com/strategic-communication-how-to-develop-strategic-messaging-and-positioning/)
 ### **🛠️ things i've built**
  
-- 🔍 [Ultimate SEO/GEO/AEO plugin](https://github.com/mykpono/ultimate-seo-geo) — search and AI-visibility auditing
+- 🔍 [Ultimate SEO/GEO/AEO](https://github.com/mykpono/ultimate-seo-geo) — search and AI-visibility auditing
 - 🔳 [QR Code Agent](https://qrcodeagent.net/) — free to use
 - ✍️ [Spreadup](https://github.com/mykpono/spreadup) — Chrome extension for formatting and publishing LinkedIn posts
