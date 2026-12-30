@@ -11,6 +11,9 @@ Product growth and go-to-market leader in San Francisco. 18 years building, mana
 
 ## 🛠️ Things I've built
 
+- 🛡️ [MAXME](https://github.com/maxme-dev) — two free Claude Code plugins, in beta, that let you see and approve what changes Claude and your projects
+  - [MaxKeep](https://github.com/maxme-dev/maxkeep) — keeps the rules you approve and stops risky commands before they run
+  - [MaxWatch](https://github.com/maxme-dev/maxwatch) — reports what changed under your Claude setup and projects; plugin updates wait until you approve them
 - 🔍 [Ultimate SEO/GEO/AEO](https://github.com/mykpono/ultimate-seo-geo) — open-source skill that audits sites for Google and AI search 100+ GitHub stars
 - 🔳 [QR Code Agent](https://qrcodeagent.net/) — free, no-sign-up QR generator that runs in the browser
 - ✍️ [Spreadup](https://github.com/mykpono/spreadup) — Chrome extension for formatting and publishing LinkedIn posts
