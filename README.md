@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Myk
 
-I build products and the growth systems behind them. Product growth and GTM leader in San Francisco. I've grown a few products 3x and now build open-source tools for AI agents.
+I build products and the growth systems behind them. Product growth and GTM leader in San Francisco. Scaled products 3x, more than once. Now building open-source tools for AI agents.
 
 ## 🛠️ Things I've built
 
